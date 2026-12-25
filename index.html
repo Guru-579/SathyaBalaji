@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sathya Kumari & Bala Balaji - Wedding Celebration</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Allura&family=Gurajada&family=Mallanna&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Global Overlay for fade effect -->
+    <div id="global-overlay"></div>
+
+    <!-- Opening Scroll Animation -->
+    <div id="opening-layer">
+        <div id="story-layer"></div>
+        
+        <div class="scroll-container">
+            <!-- Top Roller -->
+            <div class="scroll-roller top"></div>
+            
+            <!-- Tassels -->
+            <div class="tassel-string left"></div>
+            <div class="tassel-string right"></div>
+            
+            <!-- Parchment Content -->
+            <div class="scroll-parchment">
+                <div class="scroll-content">
+                    <img src="logo.png" alt="Wedding Logo" class="custom-logo">
+                    <h2 class="names-banner">Sathya Kumari & Bala Balaji</h2>
+                    <span style="font-family: 'Gurajada', serif; font-size: 2.2rem;">సత్య కుమారి & బాల బాలాజీ</span>
+                </div>
+            </div>
+            
+            <!-- Bottom Roller -->
+            <div class="scroll-roller bottom"></div>
+            
+            <!-- Ganesh Seal -->
+            <div class="scroll-seal">
+                <img src="ganesh_seal.png" alt="Ganesh Seal" class="seal-image">
+            </div>
+        </div>
+        
+        <div class="tap-hint">
+            <p>✨ Tap to Open ✨</p>
+            <span>Click Anywhere</span>
+        </div>
+    </div>
+
+    <!-- Flower Petal Rain -->
+    <div id="rain-container"></div>
+
+    <!-- Hanging Decorations -->
+    <div class="hanging-decor">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u1">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u2">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u3">
+        <img src="umbrella.png" alt="Decoration" class="umbrella u4">
+    </div>
+
+    <!-- Music Player -->
+    <div id="music-player" class="music-player">
+        <button id="music-toggle" class="music-toggle" aria-label="Toggle Music">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="background-music" loop>
+            <source src="bgsong.mpeg" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Hero Card -->
+        <div class="hero-card muggu-corners">
+            <!-- Sacred Corner Symbols -->
+            <div class="corner-symbol top-left">
+                <span class="symbol-om">ఓం</span>
+            </div>
+            <div class="corner-symbol top-right">
+                <span class="symbol-swastika">卍</span>
+            </div>
+            <p class="subhalekha">We Joyfully Invite You To</p>
+            <h1 class="couple-names">Sathya Kumari & Bala Balaji</h1>
+            <p class="telugu-names" style="font-family: 'Gurajada', serif; font-size: 2.5rem; margin-top: 5px;">సత్య కుమారి & బాల బాలాజీ</p>
+            <div class="wedding-text">Wedding</div>
+
+            <div class="date-divider">JANUARY <span class="date-08">01</span>, 2027</div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Hyderabad</p>
+            <!-- <a href="https://www.google.com/maps/search/Rajahmundry+Jaggampeta" target="_blank" class="location-link" title="Click to view on Google Maps">
+               
+            </a> -->
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-grid">
+                <div class="cd-box">
+                    <span class="cd-num" id="days">00</span>
+                    <span class="cd-label">Days</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="hours">00</span>
+                    <span class="cd-label">Hours</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="minutes">00</span>
+                    <span class="cd-label">Minutes</span>
+                </div>
+                <div class="cd-box">
+                    <span class="cd-num" id="seconds">00</span>
+                    <span class="cd-label">Seconds</span>
+                </div>
+            </div>
+
+            <!-- Family Section -->
+            <div class="family-grid">
+                <div class="family-group">
+                    <p class="side-tag">The Bride</p>
+                    <div class="family-photo-container">
+                        <img src="satya.jpeg" alt="Sathya Kumari" class="family-photo">
+                    </div>
+                    <div class="family-header" style="text-align: center;">
+                        <span class="te1" style="font-size: 2.2rem; display:block; line-height: 1.2;">Sathya Kumari</span>
+                        <span class="te" style="font-size: 2rem; font-family: 'Gurajada', serif; display:block; margin-bottom: 0px; line-height: 1.2;">చి।। ల।। సౌ।। సత్య కుమారి</span>
+                        <span class="te" style="font-size: 0.9rem; display:block; margin-top: 0;">MCA., Software Engineer</span>
+                    </div>
+                    <div class="names-list" style="margin-top: 20px; text-align: center;">
+                        <p style="margin: 0; font-size: 0.9rem; font-weight: normal; color: var(--card-text);">Daughter of</p>
+                        <p style="margin: 5px 0 0 0; font-size: 1.05rem; font-weight: 600; color: var(--maroon);">Sri Varanasi Viswavara Prasad & Smt. Anantha Lakshmi</p>
+                    </div>
+                </div>
+                
+                <div class="family-group">
+                    <p class="side-tag">The Groom</p>
+                    <div class="family-photo-container">
+                        <img src="balaji.jpeg" alt="Bala Balaji" class="family-photo">
+                    </div>
+                    <div class="family-header" style="text-align: center;">
+                       <span class="te1" style="font-size: 2.2rem; display:block; line-height: 1.2;">Bala Balaji</span>
+                        <span class="te" style="font-size: 2rem; font-family: 'Gurajada', serif; display:block; margin-bottom: 0px; line-height: 1.2;">చి।। బాల బాలాజీ</span>
+                        <span class="te" style="font-size: 0.9rem; display:block; margin-top: 0;">B.Tech., Software Engineer</span>
+                    </div>
+                    <div class="names-list" style="margin-top: 20px; text-align: center;">
+                        <p style="margin: 0; font-size: 0.9rem; font-weight: normal; color: var(--card-text);">Son of</p>
+                        <p style="margin: 5px 0 0 0; font-size: 1.05rem; font-weight: 600; color: var(--maroon);">Sri Thoomu Ramu & Smt. Satyavani</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Invitation Message -->
+        <div class="invite-msg">
+            <p>With the blessings of our families,</p>
+            <p>We cordially invite and request the honor of your presence as we begin our journey together</p>
+            <p class="msg-highlight">in love, laughter, and happily ever after.</p>
+        </div>
+        <!-- Wedding Schedule -->
+        
+        <!-- Sumuhurtham Section -->
+        <div class="date-card sumuhurtham-card fade-in" style="margin: 30px auto; width: 95%; max-width: 600px; border: 2px solid var(--maroon); border-radius:12px; background-image: linear-gradient(rgba(255, 250, 240, 0.9), rgba(255, 250, 240, 0.9)), url('card_bg_ty.png'); background-size: cover; padding: 20px;">
+            <h2 class="schedule-title" style="margin-top:0; color:var(--maroon); font-family: var(--display-font); font-weight: 700; letter-spacing: 2px;">SUMUHURTHAM</h2>
+            <p class="schedule-sub">వివాహము</p>
+            <div class="event-item" style="text-align:center; margin-top: 20px;">
+                <p class="ev-detail" style="font-size: 1.2rem; color: var(--maroon); font-weight: bold;"><i class="fas fa-calendar-check" style="margin-right:8px;"></i>Friday, 1 January 2027</p>
+                <p class="ev-detail" style="margin-top: 10px; font-size: 1.1rem;"><i class="far fa-clock" style="margin-right:8px;"></i>4:01 AM</p>
+                <p class="ev-detail" style="margin-top: 6px; color: var(--gold-dark); font-size: 0.95rem;">(Thursday night, 31 December 2026)</p>
+                <p class="ev-detail" style="margin-top: 10px;"><strong>Nakshatram:</strong> Swathi Nakshatram</p>
+                <p class="ev-detail" style="margin-top: 8px;"><strong>Lagnam:</strong> Vrischika Lagnam</p>
+                
+                <div style="margin-top: 25px; padding: 15px; border-top: 1px dashed var(--gold); border-bottom: 1px dashed var(--gold); background:rgba(218,165,32,0.05);">
+                    <p style="font-family: 'Mallanna', sans-serif; color: var(--brown-wood); font-size: 1.2rem; line-height: 1.8; font-weight:600;">
+                        స్వస్తిశ్రీ చాంద్రమాన శ్రీ పరాభవ నామ<br>
+                        సంవత్సర మార్గశిర మాస నవమి<br><br>
+                        తేది 31-12-2026 గురువారం రాత్రి<br>
+                        తెల్లవారితే 01-01-2027 శుక్రవారం<br>
+                        తెల్లవారు జామున గం॥ 4:01 ని॥లకు<br><br>
+                        స్వాతి నక్షత్ర యుక్త వృశ్చిక<br>
+                        లగ్నమందు జరుగును.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wedding Schedule -->
+        <h2 class="schedule-title">Event Timeline</h2>
+        <p class="schedule-sub">వేడుకలు</p>
+
+        <div class="events-wrapper">
+            <!-- Reception -->
+            <div class="date-card card-1">
+                <div class="date-header">
+                    <i class="fas fa-calendar-alt" style="margin-right: 10px;"></i>
+                    December 31, 2026 - Thursday
+                </div>
+                <div class="event-item">
+                    <h3 class="ev-title">Reception</h3>
+                    <p class="ev-telugu">రిసెప్షన్</p>
+                    <p class="ev-detail"><i class="far fa-clock"></i> 7:00 PM onwards</p>
+                    <div class="location-row">
+                        <p class="ev-detail"><i class="fas fa-map-marker-alt"></i> 8-3-228/678/1009/496, NSB nagar, SPR hills, Yousufguda, Khairtabad, Hyderabad - 500045.</p>
+                        <div class="map-icon-wrapper">
+                            <span class="map-icon" onclick="toggleMap(this)">
+                                <i class="fas fa-map"></i>
+                            </span>
+                            <span class="tap-me-text">(tap me)</span>
+                        </div>
+                    </div>
+                    <p class="ev-detail" style="margin-top:6px;"><strong>Landmark:</strong> Sai baba temple, Om nagar</p>
+                    <p class="ev-detail" style="margin-top:6px;"><i class="fas fa-phone-alt"></i> <strong>Phone no:</strong> <a href="tel:9700900801" style="color:inherit; text-decoration:none;">9700900801</a>, <a href="tel:9700750072" style="color:inherit; text-decoration:none;">9700750072</a></p>
+                    <div class="map-embed">
+                        <iframe src="https://maps.google.com/maps?q=NSB+Nagar,+SPR+Hills,+Yousufguda,+Khairtabad,+Hyderabad+500045&t=&z=15&ie=UTF8&iwloc=&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a href="https://www.google.com/maps/search/?api=1&query=NSB+Nagar+SPR+Hills+Yousufguda+Khairtabad+Hyderabad+500045" target="_blank" class="open-maps-btn">
+                            <i class="fas fa-external-link-alt"></i> Click to View on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wedding Ceremony -->
+            <div class="date-card card-2 wedding">
+                <div class="date-header">
+                    <i class="fas fa-calendar-alt" style="margin-right: 10px;"></i>
+                    January 1, 2027 - Friday
+                </div>
+                <div class="event-item">
+                    <h3 class="ev-title">Wedding Ceremony</h3>
+                    <p class="ev-telugu">వివాహము</p>
+                    <p class="ev-detail"><i class="far fa-clock"></i> 4:01 AM</p>
+                    <div class="location-row">
+                        <p class="ev-detail"><i class="fas fa-map-marker-alt"></i> Mahmood house Grand Garden, Yousufguda checkpost, Beside Bharath petrol bunk, Hyderabad 500045.</p>
+                        <div class="map-icon-wrapper">
+                            <span class="map-icon" onclick="toggleMap(this)">
+                                <i class="fas fa-map"></i>
+                            </span>
+                            <span class="tap-me-text">(tap me)</span>
+                        </div>
+                    </div>
+                    <div class="map-embed">
+                        <iframe src="https://maps.google.com/maps?q=Mahmood+House+Grand+Garden,+Yousufguda+checkpost,+Hyderabad+500045&t=&z=15&ie=UTF8&iwloc=&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Mahmood+House+Grand+Garden+Yousufguda+checkpost+Hyderabad+500045" target="_blank" class="open-maps-btn">
+                            <i class="fas fa-external-link-alt"></i> Click to View on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+                    </div>
+
+        <!-- Thank You Card -->
+        <div class="thankyou-card muggu-corners">
+            <div style="font-size: 3rem; margin-bottom: 10px;">🙏</div>
+            <h2 class="couple-names-small">Thank You</h2>
+            <p class="telugu-names" style="font-size: 1.5rem; margin-top: 10px;">ధన్యవాదాలు</p>
+            
+            <p style="margin-top: 25px; font-size: 1.1rem; line-height: 1.8;">
+                Your presence is the greatest gift we could ask for.<br>
+                Thank you for being part of our special day and<br>
+                for the love, laughter, and blessings you bring into our lives.
+            </p>
+            
+            <p style="margin-top: 20px; font-size: 1rem; color: var(--gold-dark); font-weight: 600;">
+                As we begin this new chapter together,<br>
+                we carry your warmth and wishes in our hearts.
+            </p>
+            
+            <div style="margin-top: 25px; padding: 15px; background: rgba(218, 165, 32, 0.1); border-radius: 10px; border-left: 3px solid var(--gold);">
+                <p style="font-style: italic; color: var(--maroon); font-size: 0.95rem;">
+                    "Two souls, one heart, blessed by the love of family and friends"
+                </p>
+            </div>
+            
+            <p style="margin-top: 25px; font-style: italic; font-size: 1.05rem;">Forever grateful,</p>
+            <p style="font-family: 'Pinyon Script', cursive; font-size: 2.5rem; color: var(--maroon); margin-top: 10px;">Sathya Kumari & Bala Balaji</p>
+            <p style="font-family: 'Gurajada', serif; font-size: 2.2rem; color: var(--gold-dark); margin-top: 0px;">సత్య కుమారి & బాల బాలాజీ</p>
+            
+            <div style="margin-top: 20px; font-size: 2rem;">💕✨🌸</div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="website-footer">
+            <div class="footer-content">
+                <p class="footer-single-line">
+                    💖 With Best Wishes from Family & Friends
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Animation Stage -->
+    <div id="animation-stage">
+        <!-- Elephants Scene -->
+        <div class="scene scene-elephants active">
+            <img src="elephant.gif" alt="Elephant" class="elephant left e1">
+            <img src="elephant.gif" alt="Elephant" class="elephant left e2">
+            <img src="elephant.gif" alt="Elephant" class="elephant right e1">
+            <img src="elephant.gif" alt="Elephant" class="elephant right e2">
+        </div>
+        
+        <!-- Couple Entry Scene -->
+        <div class="scene scene-entry">
+            <img src="bride_entry.png" alt="Bride" class="person left">
+            <img src="groom_entry.png" alt="Groom" class="person right">
+        </div>
+    </div>
+
+    <script src="script.js?v=3"></script>
+</body>
+</html>
