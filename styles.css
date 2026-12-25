@@ -1163,18 +1163,46 @@ body.invitation-open #main-content {
     font-size: 1.1rem;
 }
 
+.ev-detail.ev-address,
+.ev-detail.ev-landmark {
+    display: block;
+    text-align: center;
+    line-height: 1.55;
+    width: 100%;
+    max-width: 100%;
+    word-wrap: break-word;
+    margin-bottom: 4px;
+}
+
+.ev-detail.ev-address i {
+    width: auto;
+    margin-right: 6px;
+}
+
+.ev-detail.ev-landmark {
+    margin-top: 8px;
+}
+
+.location-row .ev-landmark {
+    margin-top: 0;
+}
+
 .location-row {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 10px;
     width: 100%;
+    margin-top: 6px;
 }
 
 .map-icon-wrapper {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
+    margin-top: 2px;
 }
 
 .map-icon {
@@ -1652,6 +1680,38 @@ body.invitation-open #main-content {
         letter-spacing: 0.4px;
     }
     
+    .date-card.wedding {
+        transform: none;
+    }
+
+    .date-header {
+        font-size: 1.15rem;
+        padding: 15px 14px;
+        text-align: center;
+        white-space: nowrap;
+    }
+
+    .date-header i {
+        margin-right: 8px !important;
+    }
+
+    .event-item {
+        padding: 20px 16px;
+    }
+
+    .map-embed {
+        width: calc(100% + 32px);
+        margin-left: -16px;
+        margin-right: -16px;
+        margin-bottom: -20px;
+    }
+
+    .ev-detail.ev-address,
+    .ev-detail.ev-landmark {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
     .schedule-title {
         font-size: 2rem;
     }
@@ -1725,7 +1785,17 @@ body.invitation-open #main-content {
     .ev-telugu {
         font-size: 1.1rem;
     }
-    
+
+    .date-header {
+        font-size: 1rem;
+        padding: 14px 10px;
+    }
+
+    .ev-detail.ev-address,
+    .ev-detail.ev-landmark {
+        font-size: 0.92rem;
+    }
+
     .family-photo-container {
         width: 120px;
         height: 150px;
@@ -1750,6 +1820,13 @@ body.invitation-open #main-content {
     .symbol-swastika {
         font-size: 1.25rem;
         padding: 6px 10px;
+    }
+}
+
+@media (max-width: 375px) {
+    .date-header {
+        font-size: 0.9rem;
+        padding: 12px 8px;
     }
 }
 
