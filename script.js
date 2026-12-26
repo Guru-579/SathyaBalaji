@@ -539,7 +539,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // ===================================
 // CONSOLE MESSAGE
 // ===================================
-console.log('%c💒 Welcome to Sathya Kumari & Bala Balaji\'s Wedding! 💒', 
+console.log('%c💒 Welcome to Satya Kumari & Bala Balaji\'s Wedding! 💒', 
     'font-size: 24px; color: #d4af37; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);');
 console.log('%c✨ Crafted with love and Indian traditions ✨', 
     'font-size: 16px; color: #800000; font-weight: bold;');
